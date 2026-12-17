@@ -27,11 +27,15 @@ USE TEST:
 |----------------|-------|---------|
 |Git123	         | 4/6	 | WEAK    |
 |qwerty	         | exit  | WEAK    |
-|2628Hello/      | 4/6	 | AVERAGE | 
+|2628Hello       | 4/6	 | AVERAGE | 
 |Wasssuup!!      | 3/6   | WEAK    | 
 |Passchecker_26  | 6/6	 | STRONG  |
 |HiFriend	     | 3/6   | WEAK    |
 ------------------------------------
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
+<img width="562" height="135" alt="image" src="https://github.com/user-attachments/assets/ef06079c-12b0-410b-b86a-896aadc91a82" />
+Test case for a strong password
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+<img width="1077" height="67" alt="image" src="https://github.com/user-attachments/assets/eec9f6a4-245a-4842-b5e6-ba3527e6df3c" />
+Test case for a common password
 
